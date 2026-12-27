@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:54:49.092Z",
+  "generatedAt": "2026-12-27T22:11:26.431Z",
   "collections": [
     {
       "name": "users",
@@ -29,14 +29,19 @@
           "type": "autodate",
           "required": false,
           "system": false,
-          "autodateTriggers": ["onCreate"]
+          "autodateTriggers": [
+            "onCreate"
+          ]
         },
         {
           "name": "updated",
           "type": "autodate",
           "required": false,
           "system": false,
-          "autodateTriggers": ["onCreate", "onUpdate"]
+          "autodateTriggers": [
+            "onCreate",
+            "onUpdate"
+          ]
         }
       ],
       "indexes": [
@@ -72,7 +77,10 @@
           "type": "select",
           "required": true,
           "system": false,
-          "selectValues": ["consulta", "exame"]
+          "selectValues": [
+            "consulta",
+            "exame"
+          ]
         },
         {
           "name": "duration",
@@ -91,14 +99,19 @@
           "type": "autodate",
           "required": false,
           "system": false,
-          "autodateTriggers": ["onCreate"]
+          "autodateTriggers": [
+            "onCreate"
+          ]
         },
         {
           "name": "updated",
           "type": "autodate",
           "required": false,
           "system": false,
-          "autodateTriggers": ["onCreate", "onUpdate"]
+          "autodateTriggers": [
+            "onCreate",
+            "onUpdate"
+          ]
         }
       ],
       "indexes": [
@@ -148,7 +161,10 @@
           "type": "select",
           "required": true,
           "system": false,
-          "selectValues": ["solicitado", "cancelado"]
+          "selectValues": [
+            "solicitado",
+            "cancelado"
+          ]
         },
         {
           "name": "notes",
@@ -161,14 +177,19 @@
           "type": "autodate",
           "required": false,
           "system": false,
-          "autodateTriggers": ["onCreate"]
+          "autodateTriggers": [
+            "onCreate"
+          ]
         },
         {
           "name": "updated",
           "type": "autodate",
           "required": false,
           "system": false,
-          "autodateTriggers": ["onCreate", "onUpdate"]
+          "autodateTriggers": [
+            "onCreate",
+            "onUpdate"
+          ]
         }
       ],
       "indexes": [
