@@ -26,7 +26,7 @@ export default function Index() {
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    document.title = 'Clínica Goiana Medicina e Diagnósticos | Consultas e Exames em Goiânia'
+    document.title = 'Clínica Goiana Medicina e Diagnósticos | Consultas e Exames em São Luís de Montes Belos'
     async function loadData() {
       try {
         const all = await listServices()
@@ -51,7 +51,7 @@ export default function Index() {
             <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100/80 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-300 text-xs font-semibold tracking-wide border border-emerald-200 dark:border-emerald-800">
                 <HeartPulse className="size-4 text-emerald-600" aria-hidden="true" />
-                <span>Tradição e Inovação Médica em Goiânia</span>
+                <span>Tradição e Inovação Médica em {CLINIC_INFO.address.city}</span>
               </div>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.15]">

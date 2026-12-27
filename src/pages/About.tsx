@@ -35,9 +35,9 @@ export default function AboutPage() {
           Cuidado que transforma vidas no coração de Goiás.
         </h1>
         <p className="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
-          Fundada com a proposta de unir rigor científico, tecnologia diagnóstica avançada e
-          acolhimento humano, a Clínica Goiana tornou-se um dos centros médicos mais respeitados de
-          Goiânia e de todo o estado.
+          A Clínica Goiana de Diagnósticos atua em São Luís de Montes Belos como
+          estabelecimento de apoio diagnóstico (SADT isolado), reunindo exames de imagem e
+          laboratoriais em um só endereço.
         </p>
       </div>
 
@@ -49,32 +49,29 @@ export default function AboutPage() {
               Trajetória
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">
-              Mais de 18 anos dedicados à saúde dos goianos
+              Uma referência em diagnóstico no oeste goiano
             </h2>
           </div>
           <p className="text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
-            O projeto da Clínica Goiana nasceu em 2006 a partir da união de médicos cardiologistas,
-            radiologistas e clínicos que sentiam falta de um espaço em Goiânia onde o paciente
-            pudesse realizar sua consulta e seus exames diagnósticos com agilidade, sem perder a
-            atenção personalizada e o calor humano.
+            A Clínica Goiana de Diagnósticos é uma referência em Medicina Diagnóstica no município de São Luís de Montes Belos e região. Ao longo dos anos, consolidou-se como referência
+            em Ressonância Magnética, Tomografia Computadorizada, Ultrassonografia,
+            Mamografia, Raio X, Oftalmologia, Consultas e outras especialidades.
           </p>
           <p className="text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
-            Ao longo dos anos, expandimos nossa estrutura no Setor Oeste, modernizamos continuamente
-            nosso parque de diagnóstico por imagem e incorporamos especialidades fundamentais como
-            ginecologia, pediatria, dermatologia, oftalmologia e ortopedia.
+            Nosso compromisso é com a qualidade diagnóstica e com o tempo de resposta ao paciente
+            e ao médico solicitante.
           </p>
-
           <div className="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-border">
-              <p className="text-2xl font-bold text-emerald-600">+150 mil</p>
+              <p className="text-2xl font-bold text-emerald-600">15</p>
               <p className="text-xs text-muted-foreground mt-1">
-                Pacientes atendidos e acompanhados com fidelidade
+                Modalidades de exame
               </p>
             </div>
             <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-border">
-              <p className="text-2xl font-bold text-emerald-600">+30 Médicos</p>
+              <p className="text-2xl font-bold text-emerald-600">15</p>
               <p className="text-xs text-muted-foreground mt-1">
-                Especialistas cooperados e titulados pelas sociedades médicas
+                Profissionais de saúde
               </p>
             </div>
           </div>
@@ -98,8 +95,8 @@ export default function AboutPage() {
             <li className="flex items-start gap-2.5">
               <CheckCircle className="size-5 text-emerald-600 shrink-0 mt-0.5" aria-hidden="true" />
               <span>
-                <strong>12 consultórios médicos privativos</strong>, climatizados e equipados para
-                conforto total.
+                <strong>Salas de exame</strong> organizadas por modalidade, com circulação separada
+                entre recepção e área técnica.
               </span>
             </li>
             <li className="flex items-start gap-2.5">
@@ -126,8 +123,7 @@ export default function AboutPage() {
             <li className="flex items-start gap-2.5">
               <CheckCircle className="size-5 text-emerald-600 shrink-0 mt-0.5" aria-hidden="true" />
               <span>
-                <strong>Estacionamento conveniado</strong> com manobrista no próprio edifício
-                Goiânia Medical Center.
+                <strong>Estacionamento</strong> na região central de São Luís de Montes Belos.
               </span>
             </li>
           </ul>

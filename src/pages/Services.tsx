@@ -223,7 +223,7 @@ export default function ServicesPage() {
           </h2>
           <p className="text-sm text-emerald-700 dark:text-emerald-300 max-w-xl">
             Realizamos parcerias com laboratórios e profissionais de outras especialidades em
-            Goiânia. Fale com a nossa recepção para verificar a disponibilidade.
+            São Luís de Montes Belos e região. Fale com a nossa recepção para verificar a disponibilidade.
           </p>
         </div>
         <Button

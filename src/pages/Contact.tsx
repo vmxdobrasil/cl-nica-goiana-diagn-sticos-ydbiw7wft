@@ -31,7 +31,7 @@ export default function ContactPage() {
   const [isSubmitting, setIsSubmitting] = useState(false)
 
   useEffect(() => {
-    document.title = 'Contato e Localização em Goiânia | Clínica Goiana'
+    document.title = 'Contato e Localização em São Luís de Montes Belos | Clínica Goiana'
   }, [])
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -68,7 +68,7 @@ export default function ContactPage() {
         </h1>
         <p className="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
           Estamos à disposição para esclarecer dúvidas sobre consultas, exames diagnósticos, valores
-          particulares, preparo de procedimentos e localização no Setor Oeste.
+          particulares, preparo de procedimentos e localização em São Luís de Montes Belos.
         </p>
       </div>
 
@@ -143,7 +143,7 @@ export default function ContactPage() {
                   <h2 className="text-base font-bold text-slate-900 dark:text-white">
                     Endereço da Unidade
                   </h2>
-                  <p className="text-xs text-muted-foreground">Setor Oeste — Goiânia / GO</p>
+                  <p className="text-xs text-muted-foreground">{CLINIC_INFO.address.neighborhood} — {CLINIC_INFO.address.city} / {CLINIC_INFO.address.state}</p>
                 </div>
               </div>
 
@@ -170,7 +170,7 @@ export default function ContactPage() {
                   className="w-full border-slate-300 dark:border-slate-700"
                 >
                   <a
-                    href="https://maps.google.com/?q=Av.+Rep%C3%BAblica+do+L%C3%ADbano,+1450+-+Setor+Oeste,+Goi%C3%A2nia+-+GO"
+                    href={`https://maps.google.com/?q=${encodeURIComponent(CLINIC_INFO.address.street + ' - ' + CLINIC_INFO.address.neighborhood + ', ' + CLINIC_INFO.address.city + ' - ' + CLINIC_INFO.address.state)}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center justify-center gap-2"
@@ -225,9 +225,9 @@ export default function ContactPage() {
             <div className="bg-slate-800 text-white p-4 flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <Building className="size-5 text-emerald-400" aria-hidden="true" />
-                <span className="font-semibold text-sm">Goiânia Medical Center — Setor Oeste</span>
+                <span className="font-semibold text-sm">{CLINIC_INFO.address.street} — {CLINIC_INFO.address.neighborhood}</span>
               </div>
-              <span className="text-xs text-slate-300">Goiânia — GO</span>
+              <span className="text-xs text-slate-300">{CLINIC_INFO.address.city} — {CLINIC_INFO.address.state}</span>
             </div>
 
             {/* Embedded Accessible Google Map */}

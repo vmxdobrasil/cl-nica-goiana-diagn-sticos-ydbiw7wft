@@ -70,11 +70,11 @@ export default function Layout() {
           <div className="flex items-center gap-6">
             <span className="flex items-center gap-1.5 text-slate-300">
               <MapPin className="size-3.5 text-emerald-400 shrink-0" aria-hidden="true" />
-              <span>Goiânia, Setor Oeste</span>
+              <span>{CLINIC_INFO.address.city}, {CLINIC_INFO.address.neighborhood}</span>
             </span>
             <span className="hidden md:flex items-center gap-1.5 text-slate-300">
               <Clock className="size-3.5 text-emerald-400 shrink-0" aria-hidden="true" />
-              <span>Seg à Sex: 06h30 às 19h | Sáb: 07h às 13h</span>
+              <span>Seg à Sex: 07h às 18h | Sáb: 07h às 12h</span>
             </span>
           </div>
 
@@ -463,7 +463,7 @@ export default function Layout() {
             <p>
               &copy; {new Date().getFullYear()} {CLINIC_INFO.name}. Todos os direitos reservados.
             </p>
-            <p>Goiânia — Goiás | Registro CRM-GO e Vigilância Sanitária</p>
+            <p>{CLINIC_INFO.address.city} — {CLINIC_INFO.address.state} | Registro CRM-GO e Vigilância Sanitária</p>
           </div>
         </div>
       </footer>
