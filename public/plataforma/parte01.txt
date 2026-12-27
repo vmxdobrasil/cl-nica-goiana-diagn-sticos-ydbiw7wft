@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GOIANA 360 · Clínica Goiana de Diagnósticos</title>
+<style>
+/* TOKENS — paleta de www.clinicagoiana.med.br (27/12/2026) */
+:root{
+  --cor-primaria:#0d6efd;
+  --cor-primaria-escura:#0a58ca;
+  --cor-primaria-clara:#e8f0fe;
+  --cor-primaria-suave:#c6dbfe;

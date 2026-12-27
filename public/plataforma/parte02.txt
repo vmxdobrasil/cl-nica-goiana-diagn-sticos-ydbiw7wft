@@ -1,0 +1,5 @@
+  --cor-marca:#895c2a;
+  --cor-marca-escura:#6f4820;
+  --cor-marca-clara:#f5ede2;
+  --cor-areia:#e4ac6b;
+  --cor-areia-clara:#fbf2e4;
