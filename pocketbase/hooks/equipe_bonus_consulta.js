@@ -16,60 +16,55 @@
  * tudo o que o handler precisa é declarado com `$` (global) ou repetido dentro
  * do callback.
  */
-routerAdd(
-  'POST',
-  '/backend/v1/equipe-bonus/consultar',
-  (e) => {
-    const esperado = $secrets.get('EQUIPE_CONSULTA_TOKEN')
-    if (!esperado) {
-      return e.json(503, { erro: 'consulta_nao_configurada' })
-    }
-    if ((e.request.header.get('x-equipe-token') || '') !== esperado) {
-      return e.json(401, { erro: 'token_invalido' })
-    }
+routerAdd('POST', '/backend/v1/equipe-bonus/consultar', (e) => {
+  const esperado = $secrets.get('EQUIPE_CONSULTA_TOKEN')
+  if (!esperado) {
+    return e.json(503, { erro: 'consulta_nao_configurada' })
+  }
+  if ((e.request.header.get('x-equipe-token') || '') !== esperado) {
+    return e.json(401, { erro: 'token_invalido' })
+  }
 
-    const body = e.requestInfo().body || {}
-    const slug = String(body.slug || '').trim()
-    const mensagem = String(body.mensagem || '').trim()
-    if (!slug || !mensagem) {
-      return e.json(400, { erro: 'slug_e_mensagem_obrigatorios' })
-    }
+  const body = e.requestInfo().body || {}
+  const slug = String(body.slug || '').trim()
+  const mensagem = String(body.mensagem || '').trim()
+  if (!slug || !mensagem) {
+    return e.json(400, { erro: 'slug_e_mensagem_obrigatorios' })
+  }
 
-    const AGENTES = [
-      'jornada-paciente',
-      'jornada-recepcao',
-      'jornada-radiologista',
-      'jornada-solicitante',
-      'jornada-faturista',
-      'jornada-gestor',
-      'acessibilidade-lgpd',
-      'coordenador-clinica-goiana',
-    ]
-    if (AGENTES.indexOf(slug) === -1) {
-      return e.json(404, { erro: 'agente_desconhecido', disponiveis: AGENTES })
-    }
+  const AGENTES = [
+    'jornada-paciente',
+    'jornada-recepcao',
+    'jornada-radiologista',
+    'jornada-solicitante',
+    'jornada-faturista',
+    'jornada-gestor',
+    'acessibilidade-lgpd',
+    'coordenador-clinica-goiana',
+  ]
+  if (AGENTES.indexOf(slug) === -1) {
+    return e.json(404, { erro: 'agente_desconhecido', disponiveis: AGENTES })
+  }
 
-    // $ai.agent(slug).chat() exige um user_id estável: usa o dono do projeto.
-    let userId = ''
-    try {
-      const users = $app.findRecordsByFilter('users', '', 'created', 1, 0)
-      if (users.length) userId = users[0].id
-    } catch (err) {
-      userId = ''
-    }
-    if (!userId) {
-      return e.json(409, { erro: 'sem_usuario_para_identidade' })
-    }
+  // $ai.agent(slug).chat() exige um user_id estável: usa o dono do projeto.
+  let userId = ''
+  try {
+    const users = $app.findRecordsByFilter('users', '', 'created', 1, 0)
+    if (users.length) userId = users[0].id
+  } catch (err) {
+    userId = ''
+  }
+  if (!userId) {
+    return e.json(409, { erro: 'sem_usuario_para_identidade' })
+  }
 
-    try {
-      const res = $ai.agent(slug).chat({
-        user_id: userId,
-        message: mensagem,
-      })
-      return e.json(200, { slug: slug, resposta: res.content || '' })
-    } catch (err) {
-      return e.json(502, { erro: 'falha_no_agente', detalhe: String(err) })
-    }
-  },
-  $apis.requireRecordAuth(),
-)
+  try {
+    const res = $ai.agent(slug).chat({
+      user_id: userId,
+      message: mensagem,
+    })
+    return e.json(200, { slug: slug, resposta: res.content || '' })
+  } catch (err) {
+    return e.json(502, { erro: 'falha_no_agente', detalhe: String(err) })
+  }
+})
