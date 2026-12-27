@@ -18,7 +18,7 @@
  */
 routerAdd(
   'POST',
-  '/api/equipe-bonus/consultar',
+  '/backend/v1/equipe-bonus/consultar',
   (e) => {
     const esperado = $secrets.get('EQUIPE_CONSULTA_TOKEN')
     if (!esperado) {
