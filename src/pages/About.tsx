@@ -35,9 +35,9 @@ export default function AboutPage() {
           Cuidado que transforma vidas no coração de Goiás.
         </h1>
         <p className="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
-          A Clínica Goiana de Diagnósticos atua em São Luís de Montes Belos como
-          estabelecimento de apoio diagnóstico (SADT isolado), reunindo exames de imagem e
-          laboratoriais em um só endereço.
+          A Clínica Goiana de Diagnósticos atua em São Luís de Montes Belos como estabelecimento de
+          apoio diagnóstico (SADT isolado), reunindo exames de imagem e laboratoriais em um só
+          endereço.
         </p>
       </div>
 
@@ -53,26 +53,23 @@ export default function AboutPage() {
             </h2>
           </div>
           <p className="text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
-            A Clínica Goiana de Diagnósticos é uma referência em Medicina Diagnóstica no município de São Luís de Montes Belos e região. Ao longo dos anos, consolidou-se como referência
-            em Ressonância Magnética, Tomografia Computadorizada, Ultrassonografia,
-            Mamografia, Raio X, Oftalmologia, Consultas e outras especialidades.
+            A Clínica Goiana de Diagnósticos é uma referência em Medicina Diagnóstica no município
+            de São Luís de Montes Belos e região. Ao longo dos anos, consolidou-se como referência
+            em Ressonância Magnética, Tomografia Computadorizada, Ultrassonografia, Mamografia, Raio
+            X, Oftalmologia, Consultas e outras especialidades.
           </p>
           <p className="text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
-            Nosso compromisso é com a qualidade diagnóstica e com o tempo de resposta ao paciente
-            e ao médico solicitante.
+            Nosso compromisso é com a qualidade diagnóstica e com o tempo de resposta ao paciente e
+            ao médico solicitante.
           </p>
           <div className="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-border">
               <p className="text-2xl font-bold text-emerald-600">15</p>
-              <p className="text-xs text-muted-foreground mt-1">
-                Modalidades de exame
-              </p>
+              <p className="text-xs text-muted-foreground mt-1">Modalidades de exame</p>
             </div>
             <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-900 border border-border">
               <p className="text-2xl font-bold text-emerald-600">15</p>
-              <p className="text-xs text-muted-foreground mt-1">
-                Profissionais de saúde
-              </p>
+              <p className="text-xs text-muted-foreground mt-1">Profissionais de saúde</p>
             </div>
           </div>
         </div>

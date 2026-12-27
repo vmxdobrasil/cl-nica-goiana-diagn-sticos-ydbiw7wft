@@ -222,8 +222,9 @@ export default function ServicesPage() {
             Não encontrou o procedimento que procura?
           </h2>
           <p className="text-sm text-emerald-700 dark:text-emerald-300 max-w-xl">
-            Realizamos parcerias com laboratórios e profissionais de outras especialidades em
-            São Luís de Montes Belos e região. Fale com a nossa recepção para verificar a disponibilidade.
+            Realizamos parcerias com laboratórios e profissionais de outras especialidades em São
+            Luís de Montes Belos e região. Fale com a nossa recepção para verificar a
+            disponibilidade.
           </p>
         </div>
         <Button

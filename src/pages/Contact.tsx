@@ -143,7 +143,10 @@ export default function ContactPage() {
                   <h2 className="text-base font-bold text-slate-900 dark:text-white">
                     Endereço da Unidade
                   </h2>
-                  <p className="text-xs text-muted-foreground">{CLINIC_INFO.address.neighborhood} — {CLINIC_INFO.address.city} / {CLINIC_INFO.address.state}</p>
+                  <p className="text-xs text-muted-foreground">
+                    {CLINIC_INFO.address.neighborhood} — {CLINIC_INFO.address.city} /{' '}
+                    {CLINIC_INFO.address.state}
+                  </p>
                 </div>
               </div>
 
@@ -225,9 +228,13 @@ export default function ContactPage() {
             <div className="bg-slate-800 text-white p-4 flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <Building className="size-5 text-emerald-400" aria-hidden="true" />
-                <span className="font-semibold text-sm">{CLINIC_INFO.address.street} — {CLINIC_INFO.address.neighborhood}</span>
+                <span className="font-semibold text-sm">
+                  {CLINIC_INFO.address.street} — {CLINIC_INFO.address.neighborhood}
+                </span>
               </div>
-              <span className="text-xs text-slate-300">{CLINIC_INFO.address.city} — {CLINIC_INFO.address.state}</span>
+              <span className="text-xs text-slate-300">
+                {CLINIC_INFO.address.city} — {CLINIC_INFO.address.state}
+              </span>
             </div>
 
             {/* Embedded Accessible Google Map */}

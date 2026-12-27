@@ -26,7 +26,8 @@ export default function Index() {
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    document.title = 'Clínica Goiana Medicina e Diagnósticos | Consultas e Exames em São Luís de Montes Belos'
+    document.title =
+      'Clínica Goiana Medicina e Diagnósticos | Consultas e Exames em São Luís de Montes Belos'
     async function loadData() {
       try {
         const all = await listServices()
